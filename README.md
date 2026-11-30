@@ -1,3 +1,13 @@
+# CURRENT SENTAURUS / G06 HANDOFF — 2026-12-01
+
+[**G06.2 GSSG bias, domain and V63 boundary alignment: detailed evidence and recovery index**](results/g06/G06_02_GSSG_BIAS_BOUNDARY_ALIGNMENT_20261201.md)
+
+G06.2: ten contacted sweeps (130 AC points), fixed-domain mesh max CAB difference 0.2444%, strong domain dependence. G06.2C: V63 lateral geometry matched; two three-terminal sweeps (26 raw points, 52 derived records). Grounded common/single reductions 44.416%/24.953%; AC-floating 28.165%/15.272%. AC-floating remains DC-grounded, contactless deferred. H0 no explicit substrate electrode; 25 um from oxide outer edge, corresponding TCAD center margin 27.57614 um. Physical equivalence OPEN. No Q3D or ML changes.
+
+Key local recovery ZIPs: `G02_SECTION13_Q3D_VERIFICATION_READY_20261105.zip`, `G02_SECTION13_ONE_SHOT_ALL_FOUR_20261105.zip`, `SECTION13_ALL_FOUR_EVIDENCE_20261105_132314.zip`, `G02_V67_FINAL_RESULTS.zip`. First two contain identical original V63 source; exact hash and provenance in linked report. Raw HPC evidence and original source uploads to Git still pending. Read report before further simulations.
+
+---
+
 # FINAL ML RESULTS — 2026-11-05 (G02, 450 DOE)
 
 **Latest completed ML evidence (supersedes V1/V2 ML experiment as the report baseline):**
