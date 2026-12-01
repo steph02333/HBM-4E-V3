@@ -1,3 +1,9 @@
+# G06 FINAL REPRESENTATIVE CAMPAIGN — 2026-12-01
+
+[Final G06.3 results, full reported endpoint table, professor requirements and ML decision](results/g06/G06_03_FINAL_REPRESENTATIVE_DECISION_20261201.md). All 11 configurations and 19 sweeps (17 new, 2 reused) completed; 494 derived records, no reported failures. Voltage dependence is conditional on nominal resistivity, topology and substrate reference. At nominal 10 ohm cm, common-mode mutual changes reach 3.758934 fF (GSSG) and 2.401771 fF (GSGSG), above prior ML MAE scales. High-resistivity GSGSG can show opposite direction. Recommend conditional voltage-aware extension feasibility, freeze existing Q3D/ML; physical equivalence remains OPEN. Full raw archive and executed scripts pending byte-level import; exact HPC path, filename and reported SHA256 in report. No more broad TCAD sweeps planned.
+
+---
+
 # CURRENT SENTAURUS / G06 HANDOFF — 2026-12-01
 
 [**G06.2 GSSG bias, domain and V63 boundary alignment: detailed evidence and recovery index**](results/g06/G06_02_GSSG_BIAS_BOUNDARY_ALIGNMENT_20261201.md)
