@@ -1,6 +1,12 @@
+# G06 SOURCE ARCHIVE AND DATA QA COMPLETE — 2026-12-01
+
+The researcher-uploaded [source and data ZIP](results/g06/G06_SOURCE_AND_DATA_GITHUB_READY.zip) has been retrieved: all 250 entries decompressed and checked against ZIP CRC32 and uncompressed size. [Principal executed scripts](scripts/g06_sentaurus/executed_archive/), [all 494 derived AC records](results/g06/ALL_AC_RECORDS.csv), [case manifest](results/g06/CASE_MANIFEST.csv), [final summary](results/g06/FINAL_SUMMARY.csv), [SHA256 manifest](results/g06/G06_SOURCE_SHA256_MANIFEST.txt) and [independent curve QA](results/g06/G06_03_ARCHIVE_QA_20261201.md) are now directly accessible. 38 groups x 13 bias points, all positive diagonals and positive 2x2 C determinants, no reported failures. Physical validation remains OPEN; full 251 MB archive with meshes/fields remains external. [Final decision](results/g06/G06_03_FINAL_REPRESENTATIVE_DECISION_20261201.md): no more broad TCAD sweeps, conditional GO for voltage-aware feasibility only, no direct Q3D/TCAD label merger or retraining of frozen ML.
+
+---
+
 # G06 FINAL REPRESENTATIVE CAMPAIGN — 2026-12-01
 
-[Final G06.3 results, full reported endpoint table, professor requirements and ML decision](results/g06/G06_03_FINAL_REPRESENTATIVE_DECISION_20261201.md). All 11 configurations and 19 sweeps (17 new, 2 reused) completed; 494 derived records, no reported failures. Voltage dependence is conditional on nominal resistivity, topology and substrate reference. At nominal 10 ohm cm, common-mode mutual changes reach 3.758934 fF (GSSG) and 2.401771 fF (GSGSG), above prior ML MAE scales. High-resistivity GSGSG can show opposite direction. Recommend conditional voltage-aware extension feasibility, freeze existing Q3D/ML; physical equivalence remains OPEN. Full raw archive and executed scripts pending byte-level import; exact HPC path, filename and reported SHA256 in report. No more broad TCAD sweeps planned.
+[Final G06.3 results, full reported endpoint table, professor requirements and ML decision](results/g06/G06_03_FINAL_REPRESENTATIVE_DECISION_20261201.md). All 11 configurations and 19 sweeps (17 new, 2 reused) completed; 494 derived records, no reported failures. Voltage dependence is conditional on nominal resistivity, topology and substrate reference. At nominal 10 ohm cm, common-mode mutual changes reach 3.758934 fF (GSSG) and 2.401771 fF (GSGSG), above prior ML MAE scales. High-resistivity GSGSG can show opposite direction. Recommend conditional voltage-aware extension feasibility, freeze existing Q3D/ML; physical equivalence remains OPEN. Source ZIP and principal executed scripts now imported; full mesh/field archive remains external. See archive QA above. No more broad TCAD sweeps planned.
 
 ---
 
