@@ -1,3 +1,12 @@
+# CA1 → V3 reproducibility and evidence (2026-12-02)
+
+- [CA1 → V3 research-cycle rationale, professor requirements, stage-by-stage provenance and scientific limitations](docs/CA1_TO_V3_RESEARCH_CYCLE_EVIDENCE_20261202.md)
+- [Original-source and raw-evidence recovery register: exact original filenames, missing artifacts, custody/checksum checks](docs/V3_SOURCE_AND_RAW_EVIDENCE_RECOVERY_20261202.md)
+
+**CA1 120-design/9×9/GPR and V3 450-design/1×1-or-2×2/ML are different experimental cycles.** Historic CA1 labels must not be pooled with V3. The new recovery inventory is documentation only; it does **not** imply that locally uploaded notebook, ZIP or TAR bytes have been committed or independently verified.
+
+---
+
 # G06 SOURCE ARCHIVE AND DATA QA COMPLETE — 2026-12-01
 
 The researcher-uploaded [source and data ZIP](results/g06/G06_SOURCE_AND_DATA_GITHUB_READY.zip) has been retrieved: all 250 entries decompressed and checked against ZIP CRC32 and uncompressed size. [Principal executed scripts](scripts/g06_sentaurus/executed_archive/), [all 494 derived AC records](results/g06/ALL_AC_RECORDS.csv), [case manifest](results/g06/CASE_MANIFEST.csv), [final summary](results/g06/FINAL_SUMMARY.csv), [SHA256 manifest](results/g06/G06_SOURCE_SHA256_MANIFEST.txt) and [independent curve QA](results/g06/G06_03_ARCHIVE_QA_20261201.md) are now directly accessible. 38 groups x 13 bias points, all positive diagonals and positive 2x2 C determinants, no reported failures. Physical validation remains OPEN; full 251 MB archive with meshes/fields remains external. [Final decision](results/g06/G06_03_FINAL_REPRESENTATIVE_DECISION_20261201.md): no more broad TCAD sweeps, conditional GO for voltage-aware feasibility only, no direct Q3D/TCAD label merger or retraining of frozen ML.
