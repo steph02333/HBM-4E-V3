@@ -1,0 +1,11 @@
+Starting PyAEDT; output: C:\CA2 result V2\GSSG_SUB_CONTACT_20261203_155108
+Nets: ['GROUND_L', 'SIG_A', 'SIG_B', 'GROUND_R', 'SUB_CONTACT']
+Solution selection (CG, DC RL, AC RL): True False False
+AEDT project built: C:\CA2 result V2\GSSG_SUB_CONTACT_20261203_155108\GSSG_ONE_SHOT_SUB_CONTACT_20261203_155108.aedt
+Running ONE CG-only Q3D solve; do not confuse this with full charge closure.
+analyze_setup returned: True
+Matrix export 1GHz returned: False
+Matrix export default returned: True
+MATRIX FILE: C:\CA2 result V2\GSSG_SUB_CONTACT_20261203_155108\Original_5net_Maxwell_C_default.txt
+DONE: send RUN_LOG.txt, RUN_MANIFEST.txt and original matrix export.
+IMPORTANT: Q_sum5 != 0 does not prove charge non-conservation.
