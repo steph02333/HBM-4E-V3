@@ -130,8 +130,11 @@ try:
         cu_objs.append((net, cu))
         if not q.modeler.subtract(outer, cu, keep_originals=True):
             raise RuntimeError("Failed oxide-core Boolean for " + net)
-    if not q.modeler.subtract(si, oxide_objs, keep_originals=True):
-        raise RuntimeError("Failed silicon-oxide Boolean")
+    # Remove BOTH oxide rings and Cu cores from silicon. Subtracting only
+    # the annuli would incorrectly leave silicon overlapping the Cu cores.
+    si_cutters = oxide_objs + [cu for _, cu in cu_objs]
+    if not q.modeler.subtract(si, si_cutters, keep_originals=True):
+        raise RuntimeError("Failed silicon/oxide/Cu non-overlap Boolean")
 
     # CONTACT PROXY: added OUTSIDE right-hand Si face, without touching a TSV.
     # The Si volume itself is intentionally not reclassified as a perfect metal.
