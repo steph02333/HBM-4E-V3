@@ -1,5 +1,14 @@
 # CA1 → V3 reproducibility and evidence (2026-12-02)
 
+
+## 2026-12-03 — One-shot GSSG five-terminal charge-accounting diagnostic (post-CA2 supplement)
+
+**Executed and documented:** [full evidence, raw five-net C/G matrix, 1-V charge column sums and limitations](results/g02/charge_contact_one_shot_20261203/README.md) · [exact slide/report editing instructions for another agent](docs/G02_GSSG_CHARGE_CONTACT_EDITOR_HANDOFF_20261203.md) · [executed PyAEDT source](scripts/diagnostics/CA2_GSSG_ONE_SHOT_SUB_CONTACT.py).
+
+This supplemental CG-only GSSG solve retained two signals, two ground TSVs and a newly added outer-face copper substrate-contact **proxy** in an unreduced 5×5 matrix. All 25 capacitance entries are symmetric to exported precision. For 1 V on SIG_A, the retained charge-column sum is **+1.086308951 fC** out of **+42.622400264 fC** on SIG_A (algebraic ratio **2.5487%**). **This is NOT a 2.55% conservation error and NOT full charge-closure validation:** infinity/reference charge was not independently extracted, and the copper-on-lossy-Si contact is not shown to be a genuine ohmic substrate terminal. Production H0, 450 DOE, frozen ML and [G02 validation gate](docs/VALIDATION_GATE.md) remain unchanged/OPEN.
+
+---
+
 - [CA1 → V3 research-cycle rationale, professor requirements, stage-by-stage provenance and scientific limitations](docs/CA1_TO_V3_RESEARCH_CYCLE_EVIDENCE_20261202.md)
 - [Original-source and raw-evidence recovery register: exact original filenames, missing artifacts, custody/checksum checks](docs/V3_SOURCE_AND_RAW_EVIDENCE_RECOVERY_20261202.md)
 
