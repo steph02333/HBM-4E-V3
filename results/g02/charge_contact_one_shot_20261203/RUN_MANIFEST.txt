@@ -1,0 +1,15 @@
+CA2 ONE-SHOT CONTACT DIAGNOSTIC; NOT EXECUTED/VALIDATED IN GITHUB
+D=4.55362 um, P=15.14774 um, H=37.677 um, tox=0.29933 um, rho=10.0 ohm-cm
+Silicon dimensions = 100.59550000 x 55.15228000 x 37.67700000 um
+Si x limits = [-50.29775000, 50.29775000] um
+Cu centers = [('GROUND_L', -22.72161), ('SIG_A', -7.57387), ('SIG_B', 7.57387), ('GROUND_R', 22.72161)]
+Silicon conductivity = 10 S/m, eps_r = 11.7; oxide eps_r=3.9
+Original Cu/SiO2/Si solids remain V63-equivalent geometrically.
+NEW side-face Cu contact sheet: x=[50.29775000,50.49775000] um, full y and z extent, touching the right exterior Si face.
+CONTACT IS A MODELLING HYPOTHESIS: CONTACTING LOSSY Si AS AN OHMIC TERMINAL IS NOT YET VERIFIED IN THE Q3D CG FORMULATION.
+Five net names: GROUND_L, SIG_A, SIG_B, GROUND_R, SUB_CONTACT.
+All five are designated Signal to retain the unreduced 5x5 Maxwell matrix.
+To evaluate SIG_A=1V, other terminals=0V: Q_i[fC]=C_iA[fF].
+Sum these five entries: Q_sum5=sum_i C_iA. It need NOT be 0 because Q3D retains an exterior/infinity reference.
+Defining Q_inf=-Q_sum5 is a bookkeeping inference, NOT independent charge-conservation validation. Independent exterior flux/current measurement would be required to close the physical gate.
+This script performs ONE 3D Q3D solve, no DOE, no ML, no original-file changes.
