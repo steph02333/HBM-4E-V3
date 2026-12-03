@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""
-ONE-SHOT CA2 DIAGNOSTIC (UNEXECUTED)
+r"""
+ONE-SHOT CA2 DIAGNOSTIC — REVISION 2 (UNEXECUTED)
 GSSG 3D geometry + explicit OUTER-SIDE silicon contact proxy + all 5 terminal nets.
 
-This is NOT a change to the frozen G02/V63 production model.
+This revision fixes the 2026-12-03 source/sink error by running CG only.\nThis is NOT a change to the frozen G02/V63 production model.
 It is NOT a validated ohmic silicon-substrate contact, and NOT an independent
 proof of global charge conservation. See the output README.
 
@@ -176,12 +176,35 @@ try:
             s["PerRefine"] = 10
             s["PerError"] = 0.5
     setup.update()
+
+    # PyAEDT 1.9.x / AEDT 2025.2: a new Q3D setup enables ALL three
+    # solutions by default. RL requires source/sink faces, which this test
+    # intentionally does not have. Disable both RL problems, retain CG.
+    # These are documented SetupQ3D properties, NOT arbitrary props keys.
+    setup.capacitance_enabled = True
+    setup.dc_enabled = False
+    setup.ac_rl_enabled = False
+    setup.update()
+
+    log("Solution selection (CG, DC RL, AC RL):",
+        setup.capacitance_enabled, setup.dc_enabled, setup.ac_rl_enabled)
+    if (setup.capacitance_enabled is not True or
+            setup.dc_enabled is not False or
+            setup.ac_rl_enabled is not False):
+        raise RuntimeError("Q3D CG-only selection did not persist. "
+                           "Inspect ONE_SHOT setup in AEDT; analysis aborted.")
+
     q.save_project()
     log("AEDT project built:", project)
-    log("Running ONE Q3D solve; do not confuse this with full charge closure.")
+    log("Running ONE CG-only Q3D solve; do not confuse this with full charge closure.")
     solved = q.analyze_setup(setup.name)
     log("analyze_setup returned:", solved)
     q.save_project()
+    if solved is not True:
+        raise RuntimeError(
+            "ONE_SHOT simulation FAILED; no fresh matrix will be exported. "
+            "Review AEDT Message Manager and RUN_LOG.txt."
+        )
 
     # Raw original 5-net Maxwell matrix, never a reduced/grounded matrix.
     # Try explicit frequency first, then nominal/default selector.
