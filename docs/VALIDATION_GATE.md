@@ -79,3 +79,12 @@ The gate summary table above dates from the V3 planning/early validation workflo
 
 See [CA1-to-V3 cycle and provenance](CA1_TO_V3_RESEARCH_CYCLE_EVIDENCE_20261202.md) and [original evidence recovery register](V3_SOURCE_AND_RAW_EVIDENCE_RECOVERY_20261202.md). These clarifications are additive; no historical gate verdict or simulated result has been replaced.
 
+## Supplementary charge-accounting diagnostic — 2026-12-03 (G02 remains OPEN)
+
+[Full source/data/evaluation record](../results/g02/charge_contact_one_shot_20261203/README.md) and [slide/report editor instructions](G02_GSSG_CHARGE_CONTACT_EDITOR_HANDOFF_20261203.md).
+
+**Outcome:** One fresh CG-only Q3D GSSG solve successfully exported an unreduced 5×5 capacitance/conductance matrix retaining both signal TSVs, both ground TSVs and a 0.20 um Cu outer-side silicon-contact *proxy*; five-net C symmetry holds to reported digits. For a 1 V SIG_A basis excitation, the retained other-terminal charge sum was -41.536091313 fC versus +42.622400264 fC on A, leaving +1.086308951 fC unclosed within these five terminals. All five excitation-column sums and the original unmodified text export are committed.
+
+**Gate decision: NO CHANGE — G02 OPEN.** The copper contact is not verified as a physical ohmic silicon tie; the model differs from production no-contact H0; full exterior/infinity response, true silicon conduction/charge boundary behaviour and independent current/flux closure remain unmeasured. Nonzero column sums are **not** evidence of lost charge, and the ratio 2.5487% is **not** a measured conservation error. This after-report diagnostic does not requalify the frozen 450-design dataset. The one-shot setup requested 1 GHz, but this run's text export has a 1 Hz header; native one-shot solution metadata have not been independently inspected here (the researcher reports an earlier known export-header issue).
+
+
